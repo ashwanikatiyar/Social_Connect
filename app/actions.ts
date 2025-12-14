@@ -109,7 +109,7 @@ export async function createPost(formData: FormData) {
   return { success: true }
 }
 
-export async function updateProfile(formData: FormData) {
+export async function updateProfile(formData: FormData) : Promise<any> {
   const supabase = await createClient()
 
   const {

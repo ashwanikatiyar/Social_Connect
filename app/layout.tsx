@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Alata } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const alata = Alata({
@@ -24,6 +25,7 @@ export default function RootLayout({
         className={`${alata.variable} antialiased`}
       >
         {children}
+        <Analytics />
       </body>
     </html>
   );
